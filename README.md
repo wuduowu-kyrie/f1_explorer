@@ -63,7 +63,6 @@ pip install -r requirements.txt
     SHOW TABLES;
    ```
    Expect **6** tables in the output.
-- 
 
 
 ## 5. MongoDB
@@ -80,11 +79,12 @@ python -m mongodb.import_to_mongodb
 Run this command again will upsert race documents, so only need to run when data in MySQL has changed.
 
 ## 6. Finally, Streamlit!
-- From project root directory, run:
+- From project root directory, run the following command:  
+When re-running the project, only this command needs to run again.
 ```
 streamlit run app.py
 ```
-When re-running the project, only this command needs to run again.
+
 ---
 
 
