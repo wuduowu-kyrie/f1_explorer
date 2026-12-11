@@ -1,15 +1,13 @@
 USE f1_project;
 
--- 新查询窗口里重新设置参数
--- 保持与之前Q6相同，方便后面公平比较
 SET @q6_selected_season = 2021;
 SET @q6_selected_round = 1;
 SET @q6_driver_ref = 'hamilton';
 SET @q6_start_lap = 1;
 SET @q6_end_lap = 10;
 
--- 实验第一步：查看原方案的执行计划
--- EXPLAIN展示查找方式，不返回圈速结果表
+-- First step: Check execution plan for original
+-- EXPLAIN shows methods to search, not returning laptime table.\
 EXPLAIN
 SELECT
     r.season,
@@ -37,7 +35,6 @@ JOIN Races AS r
 JOIN Drivers AS d
     ON lt.driver_id = d.driver_id
 
--- 固定比赛、车手和圈数范围
 WHERE r.season = @q6_selected_season
   AND r.round_number = @q6_selected_round
   AND d.driver_ref = @q6_driver_ref

@@ -1,13 +1,11 @@
 USE f1_project;
 
--- 保持与原方案完全相同的查询条件
 SET @q6_selected_season = 2021;
 SET @q6_selected_round = 1;
 SET @q6_driver_ref = 'hamilton';
 SET @q6_start_lap = 1;
 SET @q6_end_lap = 10;
 
--- 第一步：查看忽略主键后的执行计划
 EXPLAIN ANALYZE
 SELECT
     r.season,
@@ -18,7 +16,6 @@ SELECT
     lt.position,
     lt.lap_time_ms,
 
-    -- 将圈速转换成“分钟:秒.毫秒”
     CONCAT(
         FLOOR(lt.lap_time_ms / 60000),
         ':',
@@ -30,8 +27,6 @@ SELECT
     lt.beyond_official_lap_count,
     lt.race_time_outlier
 
--- 唯一的查询逻辑变化：
--- 本次查询不使用LapTimes的主键索引，不会删除主键
 FROM LapTimes AS lt IGNORE INDEX (PRIMARY)
 
 JOIN Races AS r

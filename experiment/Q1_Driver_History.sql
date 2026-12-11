@@ -1,6 +1,6 @@
 USE f1_project;
 
--- 设置车手和年份范围
+-- Set range for drivers and years
 SET @q1_driver_ref = 'hamilton';
 SET @q1_start_year = 2021;
 SET @q1_end_year = 2025;
