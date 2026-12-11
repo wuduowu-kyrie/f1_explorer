@@ -1,0 +1,117 @@
+{
+  "scope": "2015–2025 non-cancelled race sessions (R); no sprints/qualifying/practice",
+  "source_sha256": "d322ad30ece51acc51c724cfaed02beaaf03193e3ea98d67fd77fc1f5d7160fc",
+  "table_counts": {
+    "Drivers": 56,
+    "Constructors": 18,
+    "Circuits": 32,
+    "Races": 233,
+    "Results": 4698,
+    "LapTimes": 253786
+  },
+  "races_by_year": {
+    "2015": 19,
+    "2016": 21,
+    "2017": 20,
+    "2018": 21,
+    "2019": 21,
+    "2020": 17,
+    "2021": 22,
+    "2022": 22,
+    "2023": 22,
+    "2024": 24,
+    "2025": 24
+  },
+  "null_counts": {
+    "Drivers": {
+      "driver_id": 0,
+      "source_api_id": 0,
+      "driver_ref": 0,
+      "given_name": 0,
+      "family_name": 0,
+      "nationality": 0,
+      "date_of_birth": 0
+    },
+    "Constructors": {
+      "constructor_id": 0,
+      "source_api_id": 0,
+      "constructor_ref": 0,
+      "name": 0,
+      "nationality": 0
+    },
+    "Circuits": {
+      "circuit_id": 0,
+      "source_api_id": 0,
+      "circuit_ref": 0,
+      "name": 0,
+      "locality": 0,
+      "country": 0,
+      "latitude": 0,
+      "longitude": 0
+    },
+    "Races": {
+      "race_id": 0,
+      "source_session_id": 0,
+      "season": 0,
+      "round_number": 0,
+      "race_name": 0,
+      "race_date": 0,
+      "circuit_id": 0
+    },
+    "Results": {
+      "race_id": 0,
+      "driver_id": 0,
+      "constructor_id": 0,
+      "source_session_entry_id": 0,
+      "grid_position": 0,
+      "result_order": 0,
+      "points": 0,
+      "laps_completed": 0,
+      "status_code": 0,
+      "status_text": 0,
+      "is_classified": 0,
+      "status_category": 0,
+      "is_finisher": 0,
+      "eligible_position_gain": 0,
+      "observed_lap_count": 0,
+      "missing_recorded_lap_count": 0,
+      "extra_recorded_lap_count": 0
+    },
+    "LapTimes": {
+      "race_id": 0,
+      "driver_id": 0,
+      "lap_number": 0,
+      "source_lap_id": 0,
+      "position": 6,
+      "lap_time_ms": 0,
+      "is_deleted": 0,
+      "beyond_official_lap_count": 0,
+      "race_time_outlier": 0
+    }
+  },
+  "excluded_laps": [],
+  "validation": {
+    "primary_unique_keys": "passed",
+    "foreign_keys": "passed (SQLite in-memory)",
+    "sample_bahrain_hamilton": [
+      [
+        "Lewis",
+        "Hamilton",
+        "Mercedes",
+        2,
+        1,
+        25
+      ]
+    ],
+    "mysql_import": "not run"
+  },
+  "status_code_counts": {
+    "1": 1390,
+    "11": 496,
+    "0": 2533,
+    "10": 230,
+    "30": 32,
+    "20": 17
+  },
+  "grid_zero_count": 54
+}

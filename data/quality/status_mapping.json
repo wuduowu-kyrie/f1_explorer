@@ -1,0 +1,16 @@
+{
+  "source": "https://github.com/jolpica/jolpica-f1/blob/main/jolpica/formula_one/models/session.py",
+  "mapping": {
+    "0": "finished",
+    "1": "finished_lapped",
+    "10": "accident_retirement",
+    "11": "other_retirement",
+    "20": "disqualified",
+    "30": "did_not_start",
+    "40": "did_not_qualify",
+    "41": "did_not_prequalify"
+  },
+  "finisher_definition": "status_code IN (0,1)",
+  "position_gain_eligibility": "status_code IN (0,1) AND grid_position > 0",
+  "grid_zero": "Preserved sentinel; excluded from numeric position gain. Not all zero values asserted to be pit-lane starts."
+}

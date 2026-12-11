@@ -1,0 +1,33 @@
+circuit_id,source_api_id,circuit_ref,name,locality,country,latitude,longitude
+1,circuit_W8rwFAJs,silverstone,Silverstone Circuit,Silverstone,UK,52.0786,-1.01694
+2,circuit_r30Ojrot,monaco,Circuit de Monaco,Monte Carlo,Monaco,43.7347,7.42056
+5,circuit_agKQuDST,spa,Circuit de Spa-Francorchamps,Spa,Belgium,50.4372,5.97139
+7,circuit_vmT5q8o7,monza,Autodromo Nazionale di Monza,Monza,Italy,45.6156,9.28111
+8,circuit_gCKQzgQJ,nurburgring,Nürburgring,Nürburg,Germany,50.3356,6.9475
+11,circuit_OLNnxVES,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,52.3888,4.54092
+23,circuit_xmtY0hcp,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,19.4042,-99.0907
+33,circuit_nodsr7Tn,hockenheimring,Hockenheimring,Hockenheim,Germany,49.3278,8.56583
+34,circuit_VrXQoBf5,red_bull_ring,Red Bull Ring,Spielberg,Austria,47.2197,14.7647
+35,circuit_Dflr1Q9l,ricard,Circuit Paul Ricard,Le Castellet,France,43.2506,5.79167
+37,circuit_tpDerpEj,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,-23.7036,-46.6997
+44,circuit_xo04lqNS,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,45.5,-73.5228
+45,circuit_9GnkDt5q,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,44.3439,11.7167
+52,circuit_pd4fBIQZ,hungaroring,Hungaroring,Budapest,Hungary,47.5789,19.2486
+53,circuit_0Bbz8sT8,suzuka,Suzuka Circuit,Suzuka,Japan,34.8431,136.541
+56,circuit_Yxr9ajWK,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,41.57,2.26111
+59,circuit_5jHWvmoM,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,-37.8497,144.968
+60,circuit_tqQTg7rI,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2.76083,101.738
+61,circuit_vgMkq5S2,bahrain,Bahrain International Circuit,Sakhir,Bahrain,26.0325,50.5106
+62,circuit_UZRLsrE2,shanghai,Shanghai International Circuit,Shanghai,China,31.3389,121.22
+63,circuit_wXzpDITo,istanbul,Istanbul Park,Istanbul,Turkey,40.9517,29.405
+65,circuit_DAiie4ft,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,1.2914,103.864
+66,circuit_6MnmIQpm,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,24.4672,54.6031
+69,circuit_C8L45nCq,americas,Circuit of the Americas,Austin,USA,30.1328,-97.6411
+70,circuit_ekInJG5X,sochi,Sochi Autodrom,Sochi,Russia,43.4057,39.9578
+71,circuit_l6rYoxTr,baku,Baku City Circuit,Baku,Azerbaijan,40.3725,49.8533
+72,circuit_768Ch5u7,mugello,Autodromo Internazionale del Mugello,Mugello,Italy,43.9975,11.3719
+73,circuit_J9ijT6JU,portimao,Autódromo Internacional do Algarve,Portimão,Portugal,37.227,-8.6267
+74,circuit_2ZoWBxNn,losail,Lusail International Circuit,Lusail,Qatar,25.49,51.4542
+75,circuit_gtqp9VKv,jeddah,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,21.6319,39.1044
+76,circuit_nukLDdFs,miami,Miami International Autodrome,Miami,USA,25.9581,-80.2389
+77,circuit_MGz9yps6,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,36.1147,-115.173

@@ -1,0 +1,57 @@
+driver_id,source_api_id,driver_ref,given_name,family_name,nationality,date_of_birth
+759,driver_essPqmat,button,Jenson,Button,British,1980-01-19
+762,driver_rVobWg9B,raikkonen,Kimi,Räikkönen,Finnish,1979-10-17
+763,driver_WqMAI78W,alonso,Fernando,Alonso,Spanish,1981-07-29
+770,driver_rkq3RIoX,massa,Felipe,Massa,Brazilian,1981-04-25
+789,driver_6LUY5kqq,rosberg,Nico,Rosberg,German,1985-06-27
+794,driver_udWRAkPy,kubica,Robert,Kubica,Polish,1984-12-07
+795,driver_cAPSXDn9,hamilton,Lewis,Hamilton,British,1985-01-07
+798,driver_NpmnWj7a,vettel,Sebastian,Vettel,German,1987-07-03
+805,driver_TsLyZaTI,grosjean,Romain,Grosjean,French,1986-04-17
+807,driver_gADFaAX1,hulkenberg,Nico,Hülkenberg,German,1987-08-19
+812,driver_VoN0eg0x,resta,Paul,di Resta,British,1986-04-16
+814,driver_hrA0goWi,maldonado,Pastor,Maldonado,Venezuelan,1985-03-09
+815,driver_NliMiGAb,perez,Sergio,Pérez,Mexican,1990-01-26
+816,driver_yzCm34qm,ricciardo,Daniel,Ricciardo,Australian,1989-07-01
+819,driver_kCqKqFdI,gutierrez,Esteban,Gutiérrez,Mexican,1991-08-05
+820,driver_H43o382s,bottas,Valtteri,Bottas,Finnish,1989-08-28
+824,driver_8tH8zRcP,kevin_magnussen,Kevin,Magnussen,Danish,1992-10-05
+825,driver_yAyREtm5,kvyat,Daniil,Kvyat,Russian,1994-04-26
+826,driver_VNDTqAUl,ericsson,Marcus,Ericsson,Swedish,1990-09-02
+828,driver_vVFRj2xA,stevens,Will,Stevens,British,1991-06-28
+829,driver_ukIaEYIe,nasr,Felipe,Nasr,Brazilian,1992-08-21
+830,driver_nPms5pYt,sainz,Carlos,Sainz,Spanish,1994-09-01
+831,driver_VkTWWTC5,max_verstappen,Max,Verstappen,Dutch,1997-09-30
+832,driver_ZgSGE9zw,merhi,Roberto,Merhi,Spanish,1991-03-22
+833,driver_oXSYPuKt,rossi,Alexander,Rossi,American,1991-09-25
+834,driver_Em1o0wN7,jolyon_palmer,Jolyon,Palmer,British,1991-01-20
+835,driver_D4E4RT6b,wehrlein,Pascal,Wehrlein,German,1994-10-18
+836,driver_3aMv7hXW,haryanto,Rio,Haryanto,Indonesian,1993-01-22
+837,driver_Y0gHC067,vandoorne,Stoffel,Vandoorne,Belgian,1992-03-26
+838,driver_0GFvbLMc,ocon,Esteban,Ocon,French,1996-09-17
+839,driver_KgG5C2mX,giovinazzi,Antonio,Giovinazzi,Italian,1993-12-14
+840,driver_XkmSOlgX,stroll,Lance,Stroll,Canadian,1998-10-29
+841,driver_q7WdJenu,gasly,Pierre,Gasly,French,1996-02-07
+842,driver_enDp9GIA,brendon_hartley,Brendon,Hartley,New Zealander,1989-11-10
+843,driver_pAXWnsA8,leclerc,Charles,Leclerc,Monegasque,1997-10-16
+844,driver_Z04874u4,sirotkin,Sergey,Sirotkin,Russian,1995-08-27
+845,driver_BOyYHlVE,norris,Lando,Norris,British,1999-11-13
+846,driver_0Z9Cjb1U,albon,Alexander,Albon,Thai,1996-03-23
+847,driver_dPPwWNxA,russell,George,Russell,British,1998-02-15
+848,driver_mTVhQq4k,latifi,Nicholas,Latifi,Canadian,1995-06-29
+849,driver_3ujEQimb,aitken,Jack,Aitken,British,1995-09-23
+850,driver_ZZFFFYis,pietro_fittipaldi,Pietro,Fittipaldi,Brazilian,1996-06-25
+851,driver_aEOevTUh,tsunoda,Yuki,Tsunoda,Japanese,2000-05-11
+852,driver_UxnmZnub,mick_schumacher,Mick,Schumacher,German,1999-03-22
+853,driver_qz190vuw,mazepin,Nikita,Mazepin,Russian,1999-03-02
+854,driver_CyXA6GA4,zhou,Guanyu,Zhou,Chinese,1999-05-30
+855,driver_xKluwMtH,de_vries,Nyck,de Vries,Dutch,1995-02-06
+856,driver_xXhDYjcC,sargeant,Logan,Sargeant,American,2000-12-31
+857,driver_1V17qcph,piastri,Oscar,Piastri,Australian,2001-04-06
+858,driver_uLDLxCqO,lawson,Liam,Lawson,New Zealander,2002-02-11
+859,driver_19q67raM,bearman,Oliver,Bearman,British,2005-05-08
+860,driver_ElsSjDoL,colapinto,Franco,Colapinto,Argentine,2003-05-27
+861,driver_g0a6B2Hm,doohan,Jack,Doohan,Australian,2003-01-20
+862,driver_d1a4FipV,bortoleto,Gabriel,Bortoleto,Brazilian,2004-10-14
+863,driver_yNfRW5Lg,antonelli,Andrea Kimi,Antonelli,Italian,2006-08-25
+864,driver_ZiErQgDm,hadjar,Isack,Hadjar,French,2004-09-28

@@ -1,0 +1,42 @@
+{
+  "scope": "2015–2025 race sessions; raw source snapshot 2026-11-09",
+  "checks_passed": 5003,
+  "checks_failed": 0,
+  "result_count": 4698,
+  "lap_count": 253786,
+  "missing_laps_within_official_count": 0,
+  "entries_with_extra_laps": 11,
+  "extra_lap_rows": 261,
+  "entries_without_lap_records": 140,
+  "zero_grid_results": 54,
+  "missing_lap_position": 6,
+  "race_relative_time_outliers": 21385,
+  "status_categories": {
+    "finished": 2533,
+    "finished_lapped": 1390,
+    "other_retirement": 496,
+    "accident_retirement": 230,
+    "did_not_start": 32,
+    "disqualified": 17
+  },
+  "eligible_position_gain": 3887,
+  "race_counts_by_year": {
+    "2015": 19,
+    "2016": 21,
+    "2017": 20,
+    "2018": 21,
+    "2019": 21,
+    "2020": 17,
+    "2021": 22,
+    "2022": 22,
+    "2023": 22,
+    "2024": 24,
+    "2025": 24
+  },
+  "limitations": [
+    "Source-relative completeness only; not a race-by-race FIA reconciliation.",
+    "Extra lap records retained and flagged; six 2018 retirement entries remain source discrepancies, not corrected.",
+    "Extreme times are descriptive flags, not proven errors; no weather/red-flag/tyre normalization.",
+    "MySQL has not been created or loaded."
+  ]
+}

@@ -31,8 +31,10 @@ f1-project/
 │   ├── schema.sql
 │   └── data.sql
 ├── experiments/
+├── data/
 ├── .env.example
 ├── requirements.txt
+├── F1_Project_Report.pdf
 └── README.md
 ```
 
@@ -85,6 +87,14 @@ When re-running the project, only this command needs to run again.
 streamlit run app.py
 ```
 
+
+## 7. Reproduce the Index Experiments 
+Apart from the Streamlit App, this section has instructions of reproducing the experiments
+1. Open MySQL.
+2. Make sure ```sql/schema.sql``` and ```sql/data.sql``` are loaded.
+3. Execute each baseline and candidate-index phase separately.
+4. For EXPLAN ANALYZE experiments in Q6, Run either ```EXPLAIN``` or ```EXPLAN ANALYZE```
+5. Remove experimental indexes after each comparison.
 ---
 
 
